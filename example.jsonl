@@ -1,0 +1,5 @@
+{"Status":200,"Online":true,"LatencyMs":25}
+{"Status":503,"Online":false,"LatencyMs":120}
+{"Status":0,"Online":false,"LatencyMs":4000}
+{"Status":204,"Online":true,"LatencyMs":10}
+{"Status":200,"Online":true,"LatencyMs":80}

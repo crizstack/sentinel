@@ -25,4 +25,14 @@ go vet ./...
 
 ## Próxima etapa
 
-Guardar histórico, calcular percentis de latência e enviar alertas.
+Enviar alertas e separar incidentes por serviço.
+
+## Histórico e relatório
+
+```sh
+go run . -report example.jsonl
+go run . -url http://127.0.0.1:9000/ -n 5 -history history.jsonl
+go run . -report history.jsonl
+```
+
+Use um arquivo por serviço. O histórico cresce a cada consulta. O exemplo tem cinco amostras, duas falhas consecutivas e um incidente. A disponibilidade é de 60% das consultas, sem ponderação por tempo. P50 e P95 consideram apenas respostas 2xx, pelo método do posto mais próximo. Sem sucessos, ambos aparecem como zero. O relatório ordena as latências em memória.
